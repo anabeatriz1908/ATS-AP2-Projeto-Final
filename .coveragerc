@@ -1,0 +1,5 @@
+[run]
+source = main,services,database,gateway
+omit =
+    tests/*
+    conftest.py
